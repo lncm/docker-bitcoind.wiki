@@ -28,3 +28,8 @@ Example file
 * Test out the release on your own fork (does it build, does it run)
 * Open Draft pull request for comments
 * If all good, repository maintainers should run ` ./scripts/new-release.sh <full-version-name>` on that branch and then push the newly tagged branch to master. This should trigger the build.
+
+
+## Repository Maintainers
+
+* nolim1t <GPG Key: f628 7b82 CC84 bcbd>
