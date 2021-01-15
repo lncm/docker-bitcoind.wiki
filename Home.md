@@ -32,4 +32,6 @@ Example file
 
 ## Repository Maintainers
 
-* nolim1t <GPG Key: f628 7b82 CC84 bcbd>
+As of now we have the following active maintainers 
+
+* [nolim1t](https://bitcoinhackers.org/@nolim1t) <GPG Key: f628 7b82 CC84 bcbd>
