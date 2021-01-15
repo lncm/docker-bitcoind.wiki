@@ -26,7 +26,7 @@ Example file
 * Fork or Update your personal fork with master
 * Create a release folder for the release (for example v0.21)
 * Test out the release on your own fork (does it build, does it run)
-* Open Draft pull request for comments
+* Open Draft pull request for comments. (See [example](https://github.com/lncm/docker-bitcoind/pull/42) for details)
 * If all good, repository maintainers should run ` ./scripts/new-release.sh <full-version-name>` on that branch and then push the newly tagged branch to master. This should trigger the build.
 
 
